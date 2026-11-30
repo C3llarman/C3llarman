@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 12,
   "seasonType": "REG",
-  "generatedAt": "2026-11-27T15:22:32.876Z",
+  "generatedAt": "2026-11-30T03:35:01.308Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -222,12 +222,12 @@
     "homeAway": "away",
     "kickoff": "2026-11-29T13:00:00-05:00",
     "name": "Bijan Robinson",
-    "y": 0,
-    "td": 0,
-    "car": 0,
+    "y": 151,
+    "td": 1,
+    "car": 27,
     "fumblesLost": 0,
-    "firstDowns": 0,
-    "hasStats": false,
+    "firstDowns": 8,
+    "hasStats": true,
     "form": {
       "games": 10,
       "lines": [
