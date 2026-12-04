@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 13,
   "seasonType": "REG",
-  "generatedAt": "2026-12-02T04:45:42.041Z",
+  "generatedAt": "2026-12-04T06:11:40.631Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -116,7 +116,11 @@
         }
       ]
     },
-    "injury": null,
+    "injury": {
+      "status": null,
+      "practice": "Limited Participation in Practice",
+      "injury": "Ankle"
+    },
     "bench": [
       {
         "team": "WAS",
@@ -208,7 +212,11 @@
             }
           ]
         },
-        "injury": null
+        "injury": {
+          "status": null,
+          "practice": "Full Participation in Practice",
+          "injury": "Elbow"
+        }
       }
     ]
   },
@@ -603,7 +611,11 @@
             }
           ]
         },
-        "injury": null
+        "injury": {
+          "status": null,
+          "practice": "Did Not Participate In Practice",
+          "injury": "Heel"
+        }
       }
     ]
   },
@@ -726,7 +738,7 @@
   "wall": {
     "team": "KC",
     "sacksAllowed": 0,
-    "hasStats": false,
+    "hasStats": true,
     "opponent": "LA",
     "homeAway": "away",
     "kickoff": "2026-12-03T20:15:00-05:00",

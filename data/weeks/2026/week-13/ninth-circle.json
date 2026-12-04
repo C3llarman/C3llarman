@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 13,
   "seasonType": "REG",
-  "generatedAt": "2026-12-03T05:20:49.849Z",
+  "generatedAt": "2026-12-04T06:11:40.625Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -308,7 +308,11 @@
             }
           ]
         },
-        "injury": null
+        "injury": {
+          "status": null,
+          "practice": "Limited Participation in Practice",
+          "injury": "Neck"
+        }
       }
     ]
   },
@@ -546,7 +550,11 @@
         }
       ]
     },
-    "injury": null,
+    "injury": {
+      "status": null,
+      "practice": "Limited Participation in Practice",
+      "injury": "Eye"
+    },
     "bench": [
       {
         "team": "LA",
@@ -556,7 +564,7 @@
         "name": "Myles Garrett",
         "sk": 0,
         "tfl": 0,
-        "hasStats": false,
+        "hasStats": true,
         "form": {
           "games": 3,
           "lines": [

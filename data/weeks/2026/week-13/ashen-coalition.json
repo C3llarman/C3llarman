@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 13,
   "seasonType": "REG",
-  "generatedAt": "2026-12-03T05:20:49.841Z",
+  "generatedAt": "2026-12-04T06:11:40.609Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -124,13 +124,13 @@
         "homeAway": "away",
         "kickoff": "2026-12-03T20:15:00-05:00",
         "name": "Patrick Mahomes",
-        "y": 0,
+        "y": 315,
         "td": 0,
         "sk": 0,
-        "int": 0,
+        "int": 2,
         "fumblesLost": 0,
-        "firstDowns": 0,
-        "hasStats": false,
+        "firstDowns": 17,
+        "hasStats": true,
         "form": {
           "games": 11,
           "lines": [
@@ -326,7 +326,11 @@
         }
       ]
     },
-    "injury": null,
+    "injury": {
+      "status": null,
+      "practice": "Limited Participation in Practice",
+      "injury": "Not injury related - resting player"
+    },
     "bench": [
       {
         "team": "MIA",
@@ -614,7 +618,11 @@
             }
           ]
         },
-        "injury": null
+        "injury": {
+          "status": null,
+          "practice": "Limited Participation in Practice",
+          "injury": "Knee"
+        }
       }
     ]
   },
