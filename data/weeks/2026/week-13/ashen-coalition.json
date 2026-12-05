@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 13,
   "seasonType": "REG",
-  "generatedAt": "2026-12-04T15:07:55.460Z",
+  "generatedAt": "2026-12-05T14:33:59.431Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -598,7 +598,11 @@
         }
       ]
     },
-    "injury": null,
+    "injury": {
+      "status": null,
+      "practice": "Limited Participation in Practice",
+      "injury": "Not injury related - resting player"
+    },
     "bench": [
       {
         "team": "GB",

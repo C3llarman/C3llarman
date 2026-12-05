@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 13,
   "seasonType": "REG",
-  "generatedAt": "2026-12-04T15:07:55.470Z",
+  "generatedAt": "2026-12-05T14:33:59.449Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -117,8 +117,8 @@
       ]
     },
     "injury": {
-      "status": null,
-      "practice": "Full Participation in Practice",
+      "status": "Questionable",
+      "practice": "Limited Participation in Practice",
       "injury": "Ankle"
     },
     "bench": [
@@ -316,7 +316,7 @@
     },
     "injury": {
       "status": null,
-      "practice": "Did Not Participate In Practice",
+      "practice": "Full Participation in Practice",
       "injury": "Not injury related - resting player"
     },
     "bench": [
@@ -519,7 +519,11 @@
         }
       ]
     },
-    "injury": null,
+    "injury": {
+      "status": null,
+      "practice": "Full Participation in Practice",
+      "injury": "Not injury related - resting player"
+    },
     "bench": [
       {
         "team": "NYG",
@@ -616,7 +620,7 @@
           ]
         },
         "injury": {
-          "status": null,
+          "status": "Questionable",
           "practice": "Did Not Participate In Practice",
           "injury": "Heel"
         }
@@ -679,7 +683,7 @@
     },
     "injury": {
       "status": null,
-      "practice": "Did Not Participate In Practice",
+      "practice": "Full Participation in Practice",
       "injury": "Not injury related - resting player"
     }
   },
