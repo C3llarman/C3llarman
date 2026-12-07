@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 13,
   "seasonType": "REG",
-  "generatedAt": "2026-12-07T03:39:28.085Z",
+  "generatedAt": "2026-12-07T15:50:59.252Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -633,9 +633,9 @@
     "homeAway": "home",
     "kickoff": "2026-12-06T20:20:00-05:00",
     "name": "T.J. Watt",
-    "sk": 0,
-    "tfl": 0,
-    "hasStats": false,
+    "sk": 1,
+    "tfl": 2,
+    "hasStats": true,
     "form": {
       "games": 10,
       "lines": [
@@ -693,9 +693,9 @@
     "homeAway": "home",
     "kickoff": "2026-12-06T20:20:00-05:00",
     "name": "Chris Boswell",
-    "fg": 0,
-    "att": 0,
-    "hasStats": false,
+    "fg": 2,
+    "att": 2,
+    "hasStats": true,
     "form": {
       "games": 11,
       "lines": [

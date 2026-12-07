@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 13,
   "seasonType": "REG",
-  "generatedAt": "2026-12-07T03:39:28.080Z",
+  "generatedAt": "2026-12-07T15:50:59.245Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -418,12 +418,12 @@
         "homeAway": "away",
         "kickoff": "2026-12-06T20:20:00-05:00",
         "name": "Nico Collins",
-        "y": 0,
-        "c": 0,
+        "y": 15,
+        "c": 3,
         "td": 0,
         "fumblesLost": 0,
-        "firstDowns": 0,
-        "hasStats": false,
+        "firstDowns": 1,
+        "hasStats": true,
         "form": {
           "games": 9,
           "lines": [
@@ -503,8 +503,8 @@
     "kickoff": "2026-12-06T20:20:00-05:00",
     "name": "Will Anderson Jr.",
     "sk": 0,
-    "tfl": 0,
-    "hasStats": false,
+    "tfl": 1,
+    "hasStats": true,
     "form": {
       "games": 10,
       "lines": [
