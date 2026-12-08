@@ -1,22 +1,22 @@
 {
   "season": 2026,
-  "computedThroughWeek": 12,
-  "generatedAt": "2026-12-02T04:45:41.177Z",
+  "computedThroughWeek": 13,
+  "generatedAt": "2026-12-08T16:56:49.854Z",
   "parties": {
     "ashen-coalition": {
       "floorId": 5,
       "cleared": false,
-      "roomHp": 799,
+      "roomHp": 348,
       "hp": {
         "wall": 74,
         "breaker": 44,
-        "tactician": 50,
+        "tactician": 52,
         "hunter": 48,
-        "rogue": 42,
+        "rogue": 43,
         "mender": 36
       },
-      "weeksOnFloor": 1,
-      "totalWeeksPlayed": 12,
+      "weeksOnFloor": 2,
+      "totalWeeksPlayed": 13,
       "floorsCleared": 4,
       "history": [
         {
@@ -118,23 +118,31 @@
           "dmg": 501,
           "progress": 0.385,
           "hpPct": 0.91
+        },
+        {
+          "week": 13,
+          "floorId": 5,
+          "cleared": false,
+          "dmg": 451,
+          "progress": 0.347,
+          "hpPct": 0.967
         }
       ]
     },
     "ninth-circle": {
       "floorId": 5,
       "cleared": false,
-      "roomHp": 787,
+      "roomHp": 475,
       "hp": {
         "wall": 74,
         "breaker": 44,
         "tactician": 52,
         "hunter": 48,
-        "rogue": 43,
+        "rogue": 46,
         "mender": 36
       },
-      "weeksOnFloor": 1,
-      "totalWeeksPlayed": 12,
+      "weeksOnFloor": 2,
+      "totalWeeksPlayed": 13,
       "floorsCleared": 4,
       "history": [
         {
@@ -236,23 +244,31 @@
           "dmg": 513,
           "progress": 0.395,
           "hpPct": 0.967
+        },
+        {
+          "week": 13,
+          "floorId": 5,
+          "cleared": false,
+          "dmg": 312,
+          "progress": 0.24,
+          "hpPct": 0.997
         }
       ]
     },
     "emberwatch": {
       "floorId": 6,
       "cleared": false,
-      "roomHp": 613,
+      "roomHp": 167,
       "hp": {
         "wall": 74,
         "breaker": 44,
-        "tactician": 52,
+        "tactician": 47,
         "hunter": 48,
         "rogue": 46,
         "mender": 36
       },
-      "weeksOnFloor": 2,
-      "totalWeeksPlayed": 12,
+      "weeksOnFloor": 3,
+      "totalWeeksPlayed": 13,
       "floorsCleared": 5,
       "history": [
         {
@@ -353,6 +369,14 @@
           "dmg": 447,
           "progress": 0.308,
           "hpPct": 0.977
+        },
+        {
+          "week": 13,
+          "floorId": 6,
+          "cleared": false,
+          "dmg": 446,
+          "progress": 0.308,
+          "hpPct": 0.91
         }
       ]
     }

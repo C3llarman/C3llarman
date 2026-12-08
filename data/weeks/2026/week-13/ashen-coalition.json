@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 13,
   "seasonType": "REG",
-  "generatedAt": "2026-12-07T03:39:28.069Z",
+  "generatedAt": "2026-12-08T16:56:48.860Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -636,9 +636,9 @@
     "homeAway": "away",
     "kickoff": "2026-12-07T20:15:00-05:00",
     "name": "Brandon Aubrey",
-    "fg": 0,
-    "att": 0,
-    "hasStats": false,
+    "fg": 1,
+    "att": 1,
+    "hasStats": true,
     "form": {
       "games": 12,
       "lines": [

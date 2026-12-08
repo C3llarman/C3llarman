@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 13,
   "seasonType": "REG",
-  "generatedAt": "2026-12-07T15:50:59.252Z",
+  "generatedAt": "2026-12-08T16:56:48.880Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -431,12 +431,12 @@
     "homeAway": "home",
     "kickoff": "2026-12-07T20:15:00-05:00",
     "name": "Jaxon Smith-Njigba",
-    "y": 0,
-    "c": 0,
+    "y": 32,
+    "c": 2,
     "td": 0,
     "fumblesLost": 0,
-    "firstDowns": 0,
-    "hasStats": false,
+    "firstDowns": 2,
+    "hasStats": true,
     "form": {
       "games": 11,
       "lines": [
