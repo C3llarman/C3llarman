@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 14,
   "seasonType": "REG",
-  "generatedAt": "2026-12-11T00:25:07.315Z",
+  "generatedAt": "2026-12-12T08:51:48.245Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -234,8 +234,8 @@
       ]
     },
     "injury": {
-      "status": null,
-      "practice": "Did Not Participate In Practice",
+      "status": "Questionable",
+      "practice": "Limited Participation in Practice",
       "injury": "Ankle"
     },
     "bench": [
@@ -619,8 +619,8 @@
           ]
         },
         "injury": {
-          "status": null,
-          "practice": "Did Not Participate In Practice",
+          "status": "Questionable",
+          "practice": "Limited Participation in Practice",
           "injury": "Hamstring"
         }
       }

@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 14,
   "seasonType": "REG",
-  "generatedAt": "2026-12-11T16:37:38.567Z",
+  "generatedAt": "2026-12-12T08:51:48.249Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -340,7 +340,7 @@
     "injury": {
       "status": null,
       "practice": "Full Participation in Practice",
-      "injury": "Not injury related - resting player"
+      "injury": "Hip"
     },
     "bench": [
       {
@@ -551,7 +551,7 @@
     },
     "injury": {
       "status": null,
-      "practice": "Did Not Participate In Practice",
+      "practice": "Full Participation in Practice",
       "injury": "Not injury related - resting player"
     },
     "bench": [
@@ -658,7 +658,7 @@
         },
         "injury": {
           "status": null,
-          "practice": "Limited Participation in Practice",
+          "practice": "Did Not Participate In Practice",
           "injury": "Heel"
         }
       }
@@ -722,7 +722,11 @@
         }
       ]
     },
-    "injury": null
+    "injury": {
+      "status": null,
+      "practice": "Did Not Participate In Practice",
+      "injury": "Not injury related - resting player"
+    }
   },
   "mender": {
     "team": "PIT",
