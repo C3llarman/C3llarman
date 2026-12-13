@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 14,
   "seasonType": "REG",
-  "generatedAt": "2026-12-12T08:51:48.249Z",
+  "generatedAt": "2026-12-13T14:44:15.809Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -724,7 +724,7 @@
     },
     "injury": {
       "status": null,
-      "practice": "Did Not Participate In Practice",
+      "practice": "Full Participation in Practice",
       "injury": "Not injury related - resting player"
     }
   },
