@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 15,
   "seasonType": "REG",
-  "generatedAt": "2026-12-17T08:38:50.805Z",
+  "generatedAt": "2026-12-18T06:49:25.792Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -654,8 +654,8 @@
     "kickoff": "2026-12-17T20:15:00-05:00",
     "name": "Cameron Dicker",
     "fg": 0,
-    "att": 0,
-    "hasStats": false,
+    "att": 1,
+    "hasStats": true,
     "form": {
       "games": 13,
       "lines": [
