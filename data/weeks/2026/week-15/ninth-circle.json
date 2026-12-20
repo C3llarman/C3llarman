@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 15,
   "seasonType": "REG",
-  "generatedAt": "2026-12-19T09:28:11.600Z",
+  "generatedAt": "2026-12-20T08:28:29.848Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -245,12 +245,12 @@
         "homeAway": "home",
         "kickoff": "2026-12-19T17:00:00-05:00",
         "name": "Saquon Barkley",
-        "y": 0,
+        "y": 37,
         "td": 0,
-        "car": 0,
+        "car": 11,
         "fumblesLost": 0,
-        "firstDowns": 0,
-        "hasStats": false,
+        "firstDowns": 2,
+        "hasStats": true,
         "form": {
           "games": 11,
           "lines": [
