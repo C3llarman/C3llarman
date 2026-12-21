@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 15,
   "seasonType": "REG",
-  "generatedAt": "2026-12-20T23:43:17.318Z",
+  "generatedAt": "2026-12-21T05:57:06.690Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -368,12 +368,12 @@
         "homeAway": "home",
         "kickoff": "2026-12-20T16:25:00-05:00",
         "name": "Ashton Jeanty",
-        "y": 0,
+        "y": 39,
         "td": 0,
-        "car": 0,
+        "car": 14,
         "fumblesLost": 0,
-        "firstDowns": 0,
-        "hasStats": false,
+        "firstDowns": 3,
+        "hasStats": true,
         "form": {
           "games": 13,
           "lines": [
