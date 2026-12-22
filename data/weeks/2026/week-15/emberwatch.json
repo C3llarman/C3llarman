@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 15,
   "seasonType": "REG",
-  "generatedAt": "2026-12-21T05:57:06.690Z",
+  "generatedAt": "2026-12-22T11:52:04.230Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -842,8 +842,8 @@
   },
   "wall": {
     "team": "KC",
-    "sacksAllowed": 0,
-    "hasStats": false,
+    "sacksAllowed": 2,
+    "hasStats": true,
     "opponent": "NE",
     "homeAway": "home",
     "kickoff": "2026-12-21T20:15:00-05:00",
