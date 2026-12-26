@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "seasonType": "REG",
-  "generatedAt": "2026-12-25T10:51:59.640Z",
+  "generatedAt": "2026-12-26T10:23:20.102Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -385,7 +385,7 @@
     },
     "injury": {
       "status": null,
-      "practice": "Did Not Participate In Practice",
+      "practice": "Full Participation in Practice",
       "injury": "Not injury related - resting player"
     },
     "bench": [
@@ -514,12 +514,12 @@
     "homeAway": "home",
     "kickoff": "2026-12-25T20:15:00-05:00",
     "name": "Jaxon Smith-Njigba",
-    "y": 0,
-    "c": 0,
-    "td": 0,
+    "y": 121,
+    "c": 9,
+    "td": 1,
     "fumblesLost": 0,
-    "firstDowns": 0,
-    "hasStats": false,
+    "firstDowns": 7,
+    "hasStats": true,
     "form": {
       "games": 14,
       "lines": [
@@ -812,7 +812,7 @@
     },
     "injury": {
       "status": null,
-      "practice": "Limited Participation in Practice",
+      "practice": "Full Participation in Practice",
       "injury": "Not injury related - resting player"
     }
   },
@@ -883,7 +883,7 @@
       ]
     },
     "injury": {
-      "status": null,
+      "status": "Questionable",
       "practice": "Full Participation in Practice",
       "injury": "Back"
     }

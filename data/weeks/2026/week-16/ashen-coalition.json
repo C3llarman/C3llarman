@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "seasonType": "REG",
-  "generatedAt": "2026-12-25T10:51:59.621Z",
+  "generatedAt": "2026-12-26T10:23:20.089Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -16,13 +16,13 @@
     "homeAway": "away",
     "kickoff": "2026-12-25T16:30:00-05:00",
     "name": "Josh Allen",
-    "y": 0,
-    "td": 0,
-    "sk": 0,
+    "y": 291,
+    "td": 3,
+    "sk": 4,
     "int": 0,
     "fumblesLost": 0,
-    "firstDowns": 0,
-    "hasStats": false,
+    "firstDowns": 15,
+    "hasStats": true,
     "form": {
       "games": 14,
       "lines": [
@@ -396,7 +396,7 @@
       ]
     },
     "injury": {
-      "status": null,
+      "status": "Out",
       "practice": "Did Not Participate In Practice",
       "injury": "Knee"
     },
@@ -560,7 +560,7 @@
     },
     "injury": {
       "status": null,
-      "practice": "Did Not Participate In Practice",
+      "practice": "Limited Participation in Practice",
       "injury": "Ribs"
     },
     "bench": [
@@ -642,7 +642,7 @@
     "name": "Greg Rousseau",
     "sk": 0,
     "tfl": 0,
-    "hasStats": false,
+    "hasStats": true,
     "form": {
       "games": 12,
       "lines": [
@@ -708,9 +708,9 @@
         "homeAway": "away",
         "kickoff": "2026-12-25T13:00:00-05:00",
         "name": "Micah Parsons",
-        "sk": 0,
-        "tfl": 0,
-        "hasStats": false,
+        "sk": 2,
+        "tfl": 2,
+        "hasStats": true,
         "form": {
           "games": 3,
           "lines": [
