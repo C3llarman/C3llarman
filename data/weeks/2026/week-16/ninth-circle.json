@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "seasonType": "REG",
-  "generatedAt": "2026-12-26T10:23:20.097Z",
+  "generatedAt": "2026-12-27T07:26:04.042Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -357,12 +357,12 @@
     "homeAway": "away",
     "kickoff": "2026-12-27T13:00:00-05:00",
     "name": "Ja'Marr Chase",
-    "y": 0,
-    "c": 0,
-    "td": 0,
+    "y": 30,
+    "c": 5,
+    "td": 1,
     "fumblesLost": 0,
-    "firstDowns": 0,
-    "hasStats": false,
+    "firstDowns": 3,
+    "hasStats": true,
     "form": {
       "games": 14,
       "lines": [

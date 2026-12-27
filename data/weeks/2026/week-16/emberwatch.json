@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "seasonType": "REG",
-  "generatedAt": "2026-12-26T10:23:20.102Z",
+  "generatedAt": "2026-12-27T07:26:04.048Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -16,13 +16,13 @@
     "homeAway": "away",
     "kickoff": "2026-12-27T13:00:00-05:00",
     "name": "Joe Burrow",
-    "y": 0,
-    "td": 0,
-    "sk": 0,
+    "y": 117,
+    "td": 4,
+    "sk": 1,
     "int": 0,
     "fumblesLost": 0,
-    "firstDowns": 0,
-    "hasStats": false,
+    "firstDowns": 9,
+    "hasStats": true,
     "form": {
       "games": 14,
       "lines": [
@@ -152,13 +152,13 @@
         "homeAway": "away",
         "kickoff": "2026-12-27T13:00:00-05:00",
         "name": "Jayden Daniels",
-        "y": 0,
-        "td": 0,
-        "sk": 0,
+        "y": 218,
+        "td": 1,
+        "sk": 4,
         "int": 0,
         "fumblesLost": 0,
-        "firstDowns": 0,
-        "hasStats": false,
+        "firstDowns": 9,
+        "hasStats": true,
         "form": {
           "games": 12,
           "lines": [
@@ -883,7 +883,7 @@
       ]
     },
     "injury": {
-      "status": "Questionable",
+      "status": null,
       "practice": "Full Participation in Practice",
       "injury": "Back"
     }

@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "seasonType": "REG",
-  "generatedAt": "2026-12-26T10:23:20.089Z",
+  "generatedAt": "2026-12-27T07:26:04.029Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -559,7 +559,7 @@
       ]
     },
     "injury": {
-      "status": null,
+      "status": "Questionable",
       "practice": "Limited Participation in Practice",
       "injury": "Ribs"
     },
