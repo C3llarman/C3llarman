@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "seasonType": "REG",
-  "generatedAt": "2026-12-27T07:26:04.048Z",
+  "generatedAt": "2026-12-28T01:24:09.370Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -274,12 +274,12 @@
     "homeAway": "away",
     "kickoff": "2026-12-27T16:25:00-05:00",
     "name": "Christian McCaffrey",
-    "y": 0,
+    "y": 20,
     "td": 0,
-    "car": 0,
+    "car": 10,
     "fumblesLost": 0,
-    "firstDowns": 0,
-    "hasStats": false,
+    "firstDowns": 1,
+    "hasStats": true,
     "form": {
       "games": 14,
       "lines": [
@@ -395,12 +395,12 @@
         "homeAway": "home",
         "kickoff": "2026-12-27T16:05:00-05:00",
         "name": "Ashton Jeanty",
-        "y": 0,
-        "td": 0,
-        "car": 0,
-        "fumblesLost": 0,
-        "firstDowns": 0,
-        "hasStats": false,
+        "y": 101,
+        "td": 1,
+        "car": 19,
+        "fumblesLost": 1,
+        "firstDowns": 4,
+        "hasStats": true,
         "form": {
           "games": 14,
           "lines": [
@@ -750,9 +750,9 @@
     "homeAway": "home",
     "kickoff": "2026-12-27T13:00:00-05:00",
     "name": "T.J. Watt",
-    "sk": 0,
-    "tfl": 0,
-    "hasStats": false,
+    "sk": 2,
+    "tfl": 2,
+    "hasStats": true,
     "form": {
       "games": 13,
       "lines": [
@@ -823,8 +823,8 @@
     "kickoff": "2026-12-27T13:00:00-05:00",
     "name": "Chris Boswell",
     "fg": 0,
-    "att": 0,
-    "hasStats": false,
+    "att": 1,
+    "hasStats": true,
     "form": {
       "games": 13,
       "lines": [
@@ -890,8 +890,8 @@
   },
   "wall": {
     "team": "KC",
-    "sacksAllowed": 0,
-    "hasStats": false,
+    "sacksAllowed": 1,
+    "hasStats": true,
     "opponent": "SF",
     "homeAway": "home",
     "kickoff": "2026-12-27T16:25:00-05:00",
