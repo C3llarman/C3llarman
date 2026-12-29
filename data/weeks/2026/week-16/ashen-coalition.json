@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "seasonType": "REG",
-  "generatedAt": "2026-12-28T09:59:42.870Z",
+  "generatedAt": "2026-12-29T12:52:15.912Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -449,12 +449,12 @@
     "homeAway": "home",
     "kickoff": "2026-12-28T20:15:00-05:00",
     "name": "Amon-Ra St. Brown",
-    "y": 0,
-    "c": 0,
+    "y": 104,
+    "c": 5,
     "td": 0,
     "fumblesLost": 0,
-    "firstDowns": 0,
-    "hasStats": false,
+    "firstDowns": 5,
+    "hasStats": true,
     "form": {
       "games": 14,
       "lines": [

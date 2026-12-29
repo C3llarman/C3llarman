@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 16,
   "seasonType": "REG",
-  "generatedAt": "2026-12-28T01:24:09.362Z",
+  "generatedAt": "2026-12-29T12:52:15.921Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -138,12 +138,12 @@
     "homeAway": "home",
     "kickoff": "2026-12-28T20:15:00-05:00",
     "name": "Jahmyr Gibbs",
-    "y": 0,
-    "td": 0,
-    "car": 0,
-    "fumblesLost": 0,
-    "firstDowns": 0,
-    "hasStats": false,
+    "y": 94,
+    "td": 1,
+    "car": 25,
+    "fumblesLost": 1,
+    "firstDowns": 5,
+    "hasStats": true,
     "form": {
       "games": 13,
       "lines": [
@@ -761,8 +761,8 @@
   },
   "wall": {
     "team": "DET",
-    "sacksAllowed": 0,
-    "hasStats": false,
+    "sacksAllowed": 3,
+    "hasStats": true,
     "opponent": "NYG",
     "homeAway": "home",
     "kickoff": "2026-12-28T20:15:00-05:00",
