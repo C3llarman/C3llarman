@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 17,
   "seasonType": "REG",
-  "generatedAt": "2026-12-30T09:37:58.138Z",
+  "generatedAt": "2026-12-31T15:30:45.377Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -406,7 +406,11 @@
         }
       ]
     },
-    "injury": null,
+    "injury": {
+      "status": null,
+      "practice": "Did Not Participate In Practice",
+      "injury": "Not injury related - resting player"
+    },
     "bench": [
       {
         "team": "LV",
@@ -656,7 +660,11 @@
         }
       ]
     },
-    "injury": null,
+    "injury": {
+      "status": null,
+      "practice": "Did Not Participate In Practice",
+      "injury": "Not injury related - resting player"
+    },
     "bench": [
       {
         "team": "NYG",
@@ -854,7 +862,11 @@
         }
       ]
     },
-    "injury": null
+    "injury": {
+      "status": null,
+      "practice": "Did Not Participate In Practice",
+      "injury": "Not injury related - resting player"
+    }
   },
   "mender": {
     "team": "PIT",
@@ -926,7 +938,11 @@
         }
       ]
     },
-    "injury": null
+    "injury": {
+      "status": null,
+      "practice": "Did Not Participate In Practice",
+      "injury": "Illness"
+    }
   },
   "wall": {
     "team": "KC",
