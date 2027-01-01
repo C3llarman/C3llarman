@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 17,
   "seasonType": "REG",
-  "generatedAt": "2026-12-31T15:30:45.377Z",
+  "generatedAt": "2027-01-01T11:31:16.193Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -16,13 +16,13 @@
     "homeAway": "home",
     "kickoff": "2026-12-31T20:15:00-05:00",
     "name": "Joe Burrow",
-    "y": 0,
-    "td": 0,
-    "sk": 0,
+    "y": 410,
+    "td": 4,
+    "sk": 2,
     "int": 0,
     "fumblesLost": 0,
-    "firstDowns": 0,
-    "hasStats": false,
+    "firstDowns": 19,
+    "hasStats": true,
     "form": {
       "games": 15,
       "lines": [
@@ -409,7 +409,7 @@
     "injury": {
       "status": null,
       "practice": "Did Not Participate In Practice",
-      "injury": "Not injury related - resting player"
+      "injury": "kidney"
     },
     "bench": [
       {
@@ -864,7 +864,7 @@
     },
     "injury": {
       "status": null,
-      "practice": "Did Not Participate In Practice",
+      "practice": "Limited Participation in Practice",
       "injury": "Not injury related - resting player"
     }
   },
@@ -940,7 +940,7 @@
     },
     "injury": {
       "status": null,
-      "practice": "Did Not Participate In Practice",
+      "practice": "Limited Participation in Practice",
       "injury": "Illness"
     }
   },

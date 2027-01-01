@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 17,
   "seasonType": "REG",
-  "generatedAt": "2026-12-31T15:30:45.370Z",
+  "generatedAt": "2027-01-01T11:31:16.187Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -247,7 +247,11 @@
         }
       ]
     },
-    "injury": null,
+    "injury": {
+      "status": null,
+      "practice": "Did Not Participate In Practice",
+      "injury": "Ankle"
+    },
     "bench": [
       {
         "team": "PHI",
@@ -360,12 +364,12 @@
     "homeAway": "home",
     "kickoff": "2026-12-31T20:15:00-05:00",
     "name": "Ja'Marr Chase",
-    "y": 0,
-    "c": 0,
-    "td": 0,
+    "y": 185,
+    "c": 12,
+    "td": 3,
     "fumblesLost": 0,
-    "firstDowns": 0,
-    "hasStats": false,
+    "firstDowns": 9,
+    "hasStats": true,
     "form": {
       "games": 15,
       "lines": [
