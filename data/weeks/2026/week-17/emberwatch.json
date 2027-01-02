@@ -2,7 +2,7 @@
   "season": 2026,
   "week": 17,
   "seasonType": "REG",
-  "generatedAt": "2027-01-01T20:10:06.601Z",
+  "generatedAt": "2027-01-02T08:04:49.671Z",
   "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv",
   "scheduleSource": "data/schedule/2026.json",
   "party": {
@@ -407,7 +407,7 @@
       ]
     },
     "injury": {
-      "status": null,
+      "status": "Out",
       "practice": "Did Not Participate In Practice",
       "injury": "kidney"
     },
@@ -864,7 +864,7 @@
     },
     "injury": {
       "status": null,
-      "practice": "Limited Participation in Practice",
+      "practice": "Full Participation in Practice",
       "injury": "Not injury related - resting player"
     }
   },
@@ -940,7 +940,7 @@
     },
     "injury": {
       "status": null,
-      "practice": "Limited Participation in Practice",
+      "practice": "Full Participation in Practice",
       "injury": "Illness"
     }
   },
